@@ -16,7 +16,7 @@ Organiza el sistema en capas con funcionalidad relacionada con cada capa. Una ca
 
 **Capa de Datos:** Gestiona el acceso y manipulación de los datos almacenados, típicamente en una base de datos u otros sistemas de almacenamiento persistente.
 
-![image](https://github.com/user-attachments/assets/de9732e1-d4fe-49c7-aadb-db9f432bd33f)
+![image](https://github.com/user-attachments/assets/75b41cc0-2b2b-4864-84ee-673ec6f35135)
 
 https://arevalomaria.wordpress.com/wp-content/uploads/2010/12/ejemplo_mvc1.png
 
@@ -39,7 +39,7 @@ La funcionalidad del sistema se organiza en servicios, y cada servicio lo entreg
 **Servidor:** Es el sistema que responde a las solicitudes del cliente, proporcionando los servicios o recursos solicitados. Es el que maneja las operaciones complejas, la lógica de negocios y el almacenamiento de datos.
 
 
-![image](https://github.com/user-attachments/assets/d07139c0-bbba-4737-ae78-abc75e7d29ae)
+![image](https://github.com/user-attachments/assets/7e4a74d8-cfd9-481b-85f8-bc1b613a8f29)
 
 https://infimg.com/bimg/2019/02/diagrama-cliente-servidor.jpeg
 
@@ -60,7 +60,7 @@ El procesamiento de datos en un sistema se organiza de forma que cada componente
 **Filtros:** Son componentes que procesan los datos. Cada filtro toma una entrada, la transforma de alguna manera y produce una salida. Los filtros pueden ser de cualquier tipo y pueden realizar operaciones como filtrado, transformación, análisis, etc.
 
 
-![image](https://github.com/user-attachments/assets/153e2f6d-5b42-4c07-af2f-90762eee9dfa)
+![image](https://github.com/user-attachments/assets/9188b6c3-7188-46d3-85dd-966dc850e587)
 
 https://prezi.com/p/z4smwri59ayp/pipe-filter/
 
@@ -84,7 +84,7 @@ Este patrón tiene como principio que cada uno de los componentes esté separado
 **Controlador:** Dirige la interacción del usuario (por ejemplo, teclas oprimidas, clics del mouse, etcétera) y pasa estas interacciones a Vista y Modelo.
 
 
-![image](https://github.com/user-attachments/assets/27e395a9-ffdf-45de-8b17-db52ed8974b7)
+![image](https://github.com/user-attachments/assets/a9dc3c3c-4ef1-4b8c-b2f1-6f9b106bf79e)
 
 Sommerville, I. (2011). Ingeniería de software. Pearson Educación. https://www-ebooks7-24-com.ibero.basesdedatosezproxy.com/?il=3313
 
@@ -108,7 +108,7 @@ Se utiliza comúnmente en sistemas complejos que requieren la integración de di
 **Componente de control:** Este componente se encarga de gestionar y coordinar la interacción entre la pizarra y las fuentes de conocimiento. Su responsabilidad incluye el monitoreo del estado de la pizarra, la gestión de las solicitudes de lectura y escritura, y la sincronización de las operaciones entre los diferentes componentes. Puede implementar lógica para determinar cuándo se deben activar las fuentes de conocimiento en función de los cambios en la pizarra.
 
 
-![image](https://github.com/user-attachments/assets/95f11f4e-6af7-4809-9e20-b8f0813be790)
+![image](https://github.com/user-attachments/assets/901f4315-989e-4c80-a869-5703a72bf0ef)
 
 https://aprendearquitecturasoftware.wordpress.com/wp-content/uploads/2018/10/blackboard2.jpg
 
