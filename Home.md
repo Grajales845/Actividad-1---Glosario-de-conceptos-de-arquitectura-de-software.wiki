@@ -67,6 +67,20 @@ Este modelo lo podemos usar en:
 
                      - Sistemas correo electrónico (gmail, outlook)
 
+Ejemplo:
+
+![image](https://github.com/user-attachments/assets/a653afcd-f683-4abe-8ae6-6c40bf778ef6)
+
+
+SERVIDOR
+
+![image](https://github.com/user-attachments/assets/3b0aedad-8a4d-4e05-9890-47af3059d139)
+
+CLIENTE
+
+![image](https://github.com/user-attachments/assets/bf035b7c-e3e5-4e6a-b5f8-d12dafacbf5b)
+
+
 ### 3. Tubería y filtro (pipe and filter).
 
 El procesamiento de datos en un sistema se organiza de forma que cada componente de procesamiento (filtro) sea discreto y realice un tipo de transformación de datos. Los datos fluyen (como en una tubería) de un componente a otro para su procesamiento. (Somerville, 2011, p 162).
