@@ -103,6 +103,12 @@ Este modelo lo podemos usar en:
 
                      - Aplicaciones que procesan imágenes
 
+Ejemplo escenarios lista de números:
+
+![image](https://github.com/user-attachments/assets/c1961786-70ff-45c7-a1af-9f2032dc12e2)
+
+
+
 ### 4. Patrón de Modelo-Vista-Controlador.
 
 Este patrón tiene como principio que cada uno de los componentes esté separado en diferentes objetos, esto significa que los componentes no se pueden combinar dentro de una misma clase. Sirve para clasificar la información, la lógica del sistema y la interfaz que se le presenta al usuario.
