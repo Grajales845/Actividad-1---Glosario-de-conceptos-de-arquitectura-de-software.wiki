@@ -145,6 +145,25 @@ Este modelo lo podemos usar en:
 
 Ejemplo calculo de suma:
 
+![image](https://github.com/user-attachments/assets/f4e2043a-8816-4765-9e5f-5ed4f8bd4ddf)
+
+MODELO:
+
+![image](https://github.com/user-attachments/assets/350d2397-ea06-41e0-b6a3-bdd9a70a52b9)
+
+VISTA:
+
+![image](https://github.com/user-attachments/assets/1888052d-eec9-4e2b-b0a7-3e24f179ffe4)
+
+CONTROLADOR:
+
+![image](https://github.com/user-attachments/assets/60a647ca-3a33-4424-a67a-0ef3012b3802)
+
+MAIN:
+
+![image](https://github.com/user-attachments/assets/f0f45a7f-bbbb-4db7-8d3e-521944651811)
+
+
 
 ### 5. Patrón de Pizarra.
 
