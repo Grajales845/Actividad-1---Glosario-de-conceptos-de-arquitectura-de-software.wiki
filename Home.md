@@ -107,6 +107,17 @@ Ejemplo escenarios lista de números:
 
 ![image](https://github.com/user-attachments/assets/c1961786-70ff-45c7-a1af-9f2032dc12e2)
 
+FILERTS:
+
+![image](https://github.com/user-attachments/assets/91f0a41f-cb47-40d3-9d5a-4b63cdd208ae)
+
+![image](https://github.com/user-attachments/assets/1d00502a-c0df-4828-a8ce-258ea249e112)
+
+MAIN PIPE:
+
+![image](https://github.com/user-attachments/assets/02f046c0-908c-47e2-ab16-5f68444a0039)
+
+
 
 
 ### 4. Patrón de Modelo-Vista-Controlador.
