@@ -6,7 +6,7 @@ ________________________________________________________________________________
 
 ## **Patrones Arquitectónicos.**
   
-### 1. Patrón de Capas.
+### 1. Patrón en Capas.
         
 Organiza el sistema en capas con funcionalidad relacionada con cada capa. Una capa da servicios a la capa de encima, de modo que las capas de nivel inferior representan servicios núcleo que es probable se utilicen a lo largo de todo el sistema (Somerville, 2011, p 158).
 
