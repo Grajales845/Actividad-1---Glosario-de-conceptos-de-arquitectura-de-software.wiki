@@ -28,6 +28,22 @@ Este modelo lo podemos usar en:
 
                      - Sistemas bancarios o financieros.
 
+Ejemplo:
+
+![image](https://github.com/user-attachments/assets/0e05a0e9-8675-41c1-9a2f-7078ca86264f)
+
+CAPA DATOS
+
+![image](https://github.com/user-attachments/assets/68be1d49-42fb-420b-8f0a-f3d527900013)
+
+CAPA NEGOOCIO
+
+![image](https://github.com/user-attachments/assets/258a4907-d89c-4615-9ed3-e972baef75d4)
+
+CAPA PRESENTACION
+
+![image](https://github.com/user-attachments/assets/ed9ba02b-4755-4a59-996f-55e1099765b7)
+
  
 
 ### 2. Patrón de Cliente-Servidor.
