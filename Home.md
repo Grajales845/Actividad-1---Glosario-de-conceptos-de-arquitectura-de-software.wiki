@@ -28,7 +28,7 @@ Este modelo lo podemos usar en:
 
                      - Sistemas bancarios o financieros.
 
-Ejemplo:
+Ejemplo de un escenario de Gestión de Usuarios:
 
 ![image](https://github.com/user-attachments/assets/0e05a0e9-8675-41c1-9a2f-7078ca86264f)
 
