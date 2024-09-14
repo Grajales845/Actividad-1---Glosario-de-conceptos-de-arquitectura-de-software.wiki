@@ -143,6 +143,8 @@ Este modelo lo podemos usar en:
 
                      - Aplicaciones moviles (instagram).
 
+Ejemplo calculo de suma:
+
 
 ### 5. Patrón de Pizarra.
 
